@@ -1,6 +1,6 @@
 # Zeeshan Arshad
 
-SEO specialist and WordPress/Shopify developer with 4+ years of experience, based in Rawalpindi, Pakistan. Most of the websites I work on are US businesses in healthcare, ecommerce and real estate.
+SEO specialist and WordPress/Shopify developer with 4+ years of experience, based in Islamabad, Pakistan. Most of the websites I work on are US businesses in healthcare, ecommerce and real estate.
 
 ## What I do
 
